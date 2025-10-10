@@ -1,0 +1,23 @@
+{
+  "name": "@yasser_dalal/test-package",
+  "version": "1.0.1",
+  "description": "",
+  "homepage": "https://github.com/YasserDalal/reusable-hooks#readme",
+  "bugs": {
+    "url": "https://github.com/YasserDalal/reusable-hooks/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YasserDalal/reusable-hooks.git"
+  },
+  "license": "ISC",
+  "author": "Yasser Dalal",
+  "type": "commonjs",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
