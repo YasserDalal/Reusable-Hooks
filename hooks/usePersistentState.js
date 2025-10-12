@@ -1,5 +1,11 @@
 import React, { useEffect, useState } from "react";
 
+/**
+ * @param {string} key 
+ * @param {any} initialValue
+ * @returns {[any, function]}
+ */
+
 function getStorage(key) {
   try {
     const data = localStorage.getItem(key);

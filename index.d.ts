@@ -1,0 +1,1 @@
+declare module '@yasser_dalal/test-package';
